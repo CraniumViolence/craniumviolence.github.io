@@ -384,10 +384,10 @@ Nothing terribly grind intensive if you just want the baseline five.
 	- [.com]Blight Ravaged is a lot harder but can still be managed with just those two ring anoints if you don't get a really, really bad layout
 - [.ggg]Defeat Bestiary Bosses x3
 	- [.com]Buy beasts, open portals
-		- [.com]p{Farrul, First of the Plains}
-		- [.com]p{Craiceann, First of the Deep}
-		- [.com]p{Fenumus, First of the Night}
-		- [.com]p{Saqawal, First of the Sky}
+		- [.com]b{Farric Tiger Alpha} to fight `Farrul, First of the Plains`
+		- [.com]b{Craicic Spider Crab} to fight `Craiceann, First of the Deep`
+		- [.com]b{Fenumal Hybrid Arachnid} to fight `Fenumus, First of the Night`
+		- [.com]b{Saqawine Rhex} to fight `Saqawal, First of the Sky`
 - [.ggg]Complete Abyssal Depths x5
 	- [.com]Scarabs are dead so just stack the chances to spawn them on the Atlas Tree and run Abyss
 	- [.com]Threads will help but there's still no guaranteed Abyssal Depths any more
@@ -495,7 +495,7 @@ Just normal atlas progression, you'll have this before you start cleaning up cha
 		- [.com]For the `Lycia Bloodline`, defeat `Lycia, Herald of the Scourge` in the `Forbidden Sanctum`
 			- [.com]This is just completing a `Forbidden Tome`, doesn't seem to immediately have an area level requirement.
 	- [.com]Farrul
-		- [.com]For the `Farrul Bloodline`, defeat b{Farrul, First of the Plains} in the Menagerie by using a `Farric Tiger Alpha` to open a portal to his fight
+		- [.com]For the `Farrul Bloodline`, defeat `Farrul, First of the Plains` in the Menagerie by using a b{Farric Tiger Alpha} to open a portal to his fight
 	- [.com]Simulacrum
 		- [.com]For the `Delirious Bloodline` by completing a b{Simulacrum}
 			- [.com]This is all 15 waves, this is actually rather hard for the vast majority of builds. You might want a carry.
@@ -880,7 +880,7 @@ These are just the icons you see when selecting fates. Tier 3 ones have icons at
 - [.ggg]Capture a Beast holding an Essence
 	- [.com]Get Essences on the Atlas Tree and then do Bestiary Threads
 - [.ggg]Defeat a Chaplain of the Well
-	- [.com]Do Abyss Threads
+	- [.com]This is a `Mercenary`, you can buy a warrant for it or do Abyss Threads while doing Abyss Threads
 
 These are a lot less deterministic now that the terrible threads system replaced the good scarabs system. 
 
@@ -912,7 +912,7 @@ You should take "do threads" as implicitly suggesting you also spec into the thr
 	- [.com]For the `Lycia Bloodline`, defeat `Lycia, Herald of the Scourge` in the `Forbidden Sanctum`
 		- [.com]This is just completing a `Forbidden Tome`, doesn't seem to immediately have an area level requirement.
 - [.ggg]Farrul
-	- [.com]For the `Farrul Bloodline`, defeat b{Farrul, First of the Plains} in the Menagerie by using a `Farric Tiger Alpha` to open a portal to his fight
+	- [.com]For the `Farrul Bloodline`, defeat `Farrul, First of the Plains` in the Menagerie by using a b{Farric Tiger Alpha} to open a portal to his fight
 - [.ggg]Simulacrum
 	- [.com]For the `Delirious Bloodline` by completing a b{Simulacrum}
 		- [.com]This is all 15 waves, this is actually rather hard for the vast majority of builds. You might want a carry.
