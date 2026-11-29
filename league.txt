@@ -880,7 +880,7 @@ These are just the icons you see when selecting fates. Tier 3 ones have icons at
 - [.ggg]Capture a Beast holding an Essence
 	- [.com]Get Essences on the Atlas Tree and then do Bestiary Threads
 - [.ggg]Defeat a Chaplain of the Well
-	- [.com]This is a `Mercenary`, you can buy a warrant for it or do Abyss Threads while doing Abyss Threads
+	- [.com]This is a `Mercenary`, you can buy a warrant for it or do Abyss Threads while adding Mercenaries with the Atlas Tree.
 
 These are a lot less deterministic now that the terrible threads system replaced the good scarabs system. 
 
