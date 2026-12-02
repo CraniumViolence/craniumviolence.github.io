@@ -959,6 +959,15 @@ Slightly grindy if you don't do the Syndicate option.
 The option to get them after shaped regions might be more viable than it sounds, I would expect chance to work the same as the old Vaults loot quality did (better quality rewards for each successful objective in a chain).
 - You could awfully micromanage it and respec to it before clearing the final shaped region's map
 - I would avoid this under the assumption that the clears only add the chance for spawns while you have the node taken, but who knows
+
+Currently, you can get credit towards this challenge with the following two (*presumably unintended*) methods:
+- Completing `Expedition Logbooks`
+	- Set a single explosive, detonate it, kill the mobs and leave.
+	- Each Logbook completed counts as an anomaly completion.
+- Lake Islet Anomaly
+	- The Lake of Kalandra anomaly, click the Reflecting Mist a bunch of times.
+	- Each click counts as an anomaly completion.
+
 </div>
 
 # 30 Overpowering Omens
