@@ -343,6 +343,7 @@ Just normal map completions in atlas. Doesn't even say you need bonus but you pr
 	- [.com]Take all the Sacred Flora chance nodes on the Atlas Tree
 	- [.com]Take `Heart of the Grove` on the Atlas Tree
 	- [.com]Roll the Sacred Flora maybe, poedb doesn't have a list yet or it's named weirdly!
+	- [.com]Overgrown Grove anomaly bosses also count, anomaly spawns top-right quadrant.
 
 Nothing terribly grind intensive if you just want the baseline five.
 </div>
