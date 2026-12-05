@@ -967,6 +967,9 @@ Currently, you can get credit towards this challenge with the following two (*pr
 - Lake Islet Anomaly
 	- The Lake of Kalandra anomaly, click the Reflecting Mist a bunch of times.
 	- Each click counts as an anomaly completion.
+- Gambling District
+	- Each click on the Ventor's Strongbox gives 1 credit towards the challenge even if you don't have enough gold.
+	- Just spam it while being poor.
 
 </div>
 
