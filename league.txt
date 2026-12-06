@@ -1042,7 +1042,7 @@ The invitations can be annoying depending on build, but it is carry friendly.
 
 # 34 Astounding Augury
 <div id="ch-34" markdown="34">
-## Average
+## Very Hard
 ### Buyable
 ### New Content
 <h2 class="req">5 of 10 required</h2>
@@ -1078,6 +1078,8 @@ Supposedly, the Grim Fates you drop are biased based on your current map's quadr
 	- The Searing Exarch
 
 Carry friendly. I am assuming that these count even if you join the area of someone else doing them but I have not verified it. 
+
+This was bumped up to very hard purely from how many people have been failing to even get enough for this by 39/40.
 </div>
 
 # 35 Zana's Zealotry
@@ -1144,7 +1146,7 @@ I'll add full details later, or someone can make a pull request if I don't!
 
 # 39 Ultimate Undertaking
 <div id="ch-39" markdown="39">
-## Hard
+## Very Hard
 ### Buyable
 ### New Content
 <h2 class="req">3 of 10 required</h2>
@@ -1182,6 +1184,8 @@ Supposedly, the Grim Fates you drop are biased based on your current map's quadr
 It is what it is.
 
 Carry friendly. I am assuming that these count even if you join the area of someone else doing them but I have not verified it. 
+
+This was bumped up to very hard purely from how many people have been failing to even get enough for this by 39/40.
 </div>
 
 # 40 Grand Goal Grind
