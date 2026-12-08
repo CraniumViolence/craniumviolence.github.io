@@ -1210,6 +1210,7 @@ This was bumped up to very hard purely from how many people have been failing to
 - [.ggg]Complete Rare Shaper, Elder, Conqueror or Memory Guardian Maps with at least 100% Atlas Drops x50
 	- [.com]Roll or buy your maps well and get all the modifier effect you can on the tree
 	- [.com]Fragments are dead so you can't do much else here now
+	- [.com]Killing the boss in a Mirage will count as an additional map towards this challenge (once for base map and again in Mirage copy of map)
 - [.ggg]Complete Rare Tier 16 Maps with at least 8 applied Threads of any League Mechanic. Maps with multiple sets of 8 Threads will count multiple times towards this Challenge. x150
 	- [.com]Pair with the above probably
 	- [.com]Assuming you do all three it's 50 maps
