@@ -961,16 +961,12 @@ The option to get them after shaped regions might be more viable than it sounds,
 - You could awfully micromanage it and respec to it before clearing the final shaped region's map
 - I would avoid this under the assumption that the clears only add the chance for spawns while you have the node taken, but who knows
 
-Currently, you can get credit towards this challenge with the following two (*presumably unintended*) methods:
-- Completing `Expedition Logbooks`
-	- Set a single explosive, detonate it, kill the mobs and leave.
-	- Each Logbook completed counts as an anomaly completion.
+
+
+Currently, you can get credit towards this challenge with the following two (*presumably unintended*) methods (**They killed the logbooks and gambling district in 3.30.0f, no mention of the Islet so I'm leaving that until informed otherwise.**):
 - Lake Islet Anomaly
 	- The Lake of Kalandra anomaly, click the Reflecting Mist a bunch of times.
 	- Each click counts as an anomaly completion.
-- Gambling District
-	- Each click on the Ventor's Strongbox gives 1 credit towards the challenge even if you don't have enough gold.
-	- Just spam it while being poor.
 
 </div>
 
